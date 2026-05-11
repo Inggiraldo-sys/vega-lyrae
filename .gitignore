@@ -1,0 +1,21 @@
+# Llaves SSH privadas — NUNCA versionar
+vega-hetzner
+ssh-key-*.key
+*.pem
+*.key
+!*.pub
+
+# Backups grandes
+*.tar.gz
+*.zip
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

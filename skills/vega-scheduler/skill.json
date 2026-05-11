@@ -1,0 +1,17 @@
+{
+  "name": "vega-scheduler",
+  "version": "0.1.0",
+  "description": "Programa mensajes y acciones futuras de Vega usando el cron nativo de OpenClaw.",
+  "entrypoints": [],
+  "files": [
+    "SKILL.md",
+    "skill.json",
+    "scripts/schedule_once.py",
+    "scripts/schedule_recurring.py",
+    "scripts/send_now.py",
+    "scripts/list_jobs.py",
+    "scripts/cancel_job.py",
+    "scripts/lib/parse_when.py",
+    "scripts/lib/openclaw_bin.py"
+  ]
+}
